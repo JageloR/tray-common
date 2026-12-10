@@ -1,0 +1,28 @@
+[package]
+name = "tray-common"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+description = "Shared Linux tray helpers: panel theme colours, theme watches, XDG paths and a single-instance lock"
+license = "MIT"
+repository = "https://github.com/JageloR/tray-common"
+keywords = ["tray", "theme", "qss", "xdg", "inotify"]
+categories = ["gui", "filesystem"]
+readme = "README.md"
+include = [
+    "src/**/*.rs",
+    "README.md",
+    "README.ru.md",
+    "CHANGELOG.md",
+    "CHANGELOG.ru.md",
+    "LICENSE",
+]
+
+[dependencies]
+libc = "0.2"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+all = "warn"
