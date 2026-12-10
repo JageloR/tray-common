@@ -1,6 +1,6 @@
 [package]
 name = "tray-common"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.87"
 description = "Shared Linux tray helpers: panel theme colours, theme watches, XDG paths and a single-instance lock"

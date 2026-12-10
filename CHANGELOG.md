@@ -7,7 +7,17 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## [Unreleased]
 
-First release will be `0.1.0`. It is not published yet.
+## [0.1.1] - 2026-12-10
+
+### Fixed
+
+- The published package no longer includes local private planning notes. The
+  crate contents are limited by an explicit `include` whitelist; there are no
+  code changes.
+
+## [0.1.0] - 2026-12-09
+
+First release.
 
 ### Added
 
@@ -44,9 +54,9 @@ First release will be `0.1.0`. It is not published yet.
 - The crate is statically linked into the applications; it is not a system
   shared library and has no AUR package of its own.
 
-## Planned
+## Notes
 
-- Publish `0.1.0` to crates.io.
-- Migrate `tray-idle-inhibitor` and `kb-indicator-rs` to the crate.
-- Revisit a small TOML helper only if a third application needs it; the config
-  schemas are intentionally not shared.
+- `0.1.0` was published with private planning notes in the package; `0.1.1`
+  fixes the package contents.
+- A small TOML helper is worth adding only if a third application needs it; the
+  config schemas are intentionally not shared.
